@@ -2,7 +2,7 @@
 
 Can an AI assistant be trusted to write correct SQL for business questions? This project tests that on a real banking dataset and measures the answer.
 
-**Live dashboard:** PASTE_YOUR_STREAMLIT_LINK_HERE
+**Live dashboard:** (https://ai-sql-analyst-4qwv4ru6uwrxw5jt7ksnfd.streamlit.app/)
 
 ## What this project does
 
