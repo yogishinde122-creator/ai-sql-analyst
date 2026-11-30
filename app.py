@@ -2,7 +2,7 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
-st.set_page_config(page_title="Bank Churn Analytics", page_icon="🏦", layout="wide")
+st.set_page_config(page_title="AI SQL Analyst: Bank Churn Insights", page_icon="🏦", layout="wide")
 
 YELLOW = "#FFC107"
 NAVY = "#1F2A5A"
@@ -45,7 +45,7 @@ overview, by_country, by_age, by_activity, bal = load()
 st.markdown(
     """
 <div class="hero">
-  <h1>🏦 Bank Customer Churn Analytics</h1>
+  <h1>🏦 AI SQL Analyst: Bank Churn Insights</h1>
   <p>SQL analysis + AI SQL accuracy test on 10,000 customers &nbsp;|&nbsp;
   Built by Yogesh Shinde &nbsp;|&nbsp; Python · DuckDB · SQL · Streamlit</p>
 </div>
