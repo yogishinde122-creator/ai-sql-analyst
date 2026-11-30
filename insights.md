@@ -20,4 +20,4 @@ and show patterns, not proven causes.
    probably recorded at or after exit), so Complain should not be
    used to predict churn.
 8. Inactive members churn at 26.87% versus 14.27% for active members.
-9. Card type makes little difference to churn (19-22%).
+9. Card type makes little difference to churn (19-22%).git add .
