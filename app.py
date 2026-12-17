@@ -3,6 +3,9 @@ import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
 
+import secure_console
+import secure_access
+
 st.set_page_config(
     page_title="AI SQL Analyst: Bank Churn Insights",
     page_icon="🏦",
@@ -126,6 +129,10 @@ with st.sidebar:
     st.markdown("**Dataset**")
     st.markdown("Public Kaggle bank churn data, 10,000 customers, 3 countries. Only summary numbers are shown here.")
     st.markdown("---")
+    st.markdown("**Secure console (demo)**")
+    demo_role = st.selectbox("Role", list(secure_access.ROLES), index=0)
+    demo_user = st.text_input("User name", "demo-user")
+    st.markdown("---")
     st.markdown("**Built by Yogesh Shinde**")
     st.markdown("[GitHub repo](https://github.com/yogishinde122-creator/ai-sql-analyst)")
 
@@ -200,7 +207,9 @@ def insight(icon, text, kind=""):
 
 CFG = {"displayModeBar": False}
 
-tab1, tab2, tab3 = st.tabs(["📊 Churn drivers", "💰 Balance analysis", "🤖 AI SQL accuracy test"])
+tab1, tab2, tab3, tab4 = st.tabs(
+    ["📊 Churn drivers", "💰 Balance analysis", "🤖 AI SQL accuracy test", "🔐 Secure console"]
+)
 
 # ---------------- Tab 1 ----------------
 with tab1:
@@ -348,6 +357,10 @@ with tab3:
         "",
     )
     st.caption("The AI step was done manually in a chat window; only the scoring is automated.")
+
+# ---------------- Tab 4 ----------------
+with tab4:
+    secure_console.render(demo_role, demo_user)
 
 st.markdown(
     '<div class="footer">Built by Yogesh Shinde · Stillaxis · Data: public Kaggle bank churn dataset</div>',
